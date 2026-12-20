@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>PortalTab</title>
+  <meta name="description" content="A ball that rolls between two browser windows placed side by side.">
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <canvas id="stage" role="img" aria-label="Physics sandbox with one bouncing ball"></canvas>
+
+  <div id="edge-left" class="edge edge-left" aria-hidden="true"></div>
+  <div id="edge-right" class="edge edge-right" aria-hidden="true"></div>
+
+  <aside class="hud" aria-label="PortalTab status">
+    <h1>PortalTab</h1>
+    <dl>
+      <div><dt>Window</dt><dd id="hud-id"></dd></div>
+      <div><dt>Peers</dt><dd id="hud-peers" data-state="wait"></dd></div>
+      <div><dt>Left edge</dt><dd id="hud-left" data-state="off"></dd></div>
+      <div><dt>Right edge</dt><dd id="hud-right" data-state="off"></dd></div>
+      <div><dt>Ball</dt><dd id="hud-ball" data-state="wait"></dd></div>
+      <div><dt>Hand-offs</dt><dd id="hud-hops">0</dd></div>
+    </dl>
+    <button type="button" id="reset">Reset / Spawn ball</button>
+    <p id="hud-hint" class="hint"></p>
+  </aside>
+
+  <script src="portal-math.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
