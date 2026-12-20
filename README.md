@@ -2,7 +2,7 @@
 
 A ball that bounces around one browser window, and when you put a second window next to it, rolls straight across the gap into the other one. Plain HTML, CSS and JavaScript: canvas for the ball, `BroadcastChannel` for the windows talking to each other, no libraries and no physics engine.
 
-**Live site:** _add your deployed URL here_
+**Live site:** https://portaltab-dusky.vercel.app/
 
 ## Setup
 
